@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GPU Stock API</title>
+    <link rel="stylesheet" href="/styles.css" />
+    <script src="/app.js" defer></script>
+  </head>
+  <body>
+    <main>
+      <header>
+        <p class="label">REST API playground</p>
+        <h1>GPU Stock</h1>
+        <p>Graphics card inventory with JWT authentication and role-based access.</p>
+      </header>
+
+      <section>
+        <h2>Register customer</h2>
+        <form id="register-form">
+          <input name="name" placeholder="Name" required minlength="2" />
+          <input name="email" type="email" placeholder="Email" required />
+          <input name="password" type="password" placeholder="Password" required minlength="8" />
+          <button type="submit">Register</button>
+        </form>
+      </section>
+
+      <section>
+        <h2>Login</h2>
+        <form id="login-form">
+          <input name="email" type="email" placeholder="Email" required />
+          <input name="password" type="password" placeholder="Password" required />
+          <button type="submit">Login</button>
+        </form>
+      </section>
+
+      <section>
+        <h2>Protected actions</h2>
+        <div class="actions">
+          <button id="profile-button">Get profile</button>
+          <button id="gpus-button">List graphics cards</button>
+        </div>
+      </section>
+
+      <section>
+        <h2>Response</h2>
+        <pre id="output">Ready</pre>
+      </section>
+    </main>
+  </body>
+</html>
